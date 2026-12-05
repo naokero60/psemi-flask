@@ -16,7 +16,7 @@ def index():
   tasks = Todo.query.all()
   return render_template("index.html", tasks=tasks)
 
-@app.route("/create", methods=["POST"])
+@app.route("/create", methods=["POST","GET"])
 def create():
         title = request.form.get("title")
         details = request.form.get("details")
@@ -31,6 +31,17 @@ def delete(id):
   db.session.delete(delete_task)
   db.session.commit()
   return redirect('/')
+
+@app.route('/update/<int:id>',methods=["POST","GET"])
+def update(id):
+  title = request.form.get("title")
+  details = request.form.get("details")
+  update_task = Todo.query.get(id)
+  print(title,details,update_task)
+  update_task.title = title
+  update_task.details = details
+  db.session.commit()
+  return redirect("/")
 
 if __name__ == "__main__":
  app.run(debug=True)

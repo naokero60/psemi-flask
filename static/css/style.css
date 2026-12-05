@@ -1,0 +1,135 @@
+h1 {
+  color: #364e96;/*文字色*/
+  padding: 0.5em 0;/*上下の余白*/
+  border-top: solid 3px #364e96;/*上線*/
+  border-bottom: solid 3px #364e96;/*下線*/
+}
+
+h2 {
+  padding: 0.4em 0.5em;/*文字の上下 左右の余白*/
+  color: #494949;/*文字色*/
+  background: #f4f4f4;/*背景色*/
+  border-left: solid 5px #7db4e6;/*左線*/
+  border-bottom: solid 3px #d7d7d7;/*下線*/
+}
+
+h2::after {
+  /*タブ*/
+  position: absolute;
+  font-family: "Font Awesome 7 Free",'Quicksand','Avenir','Arial',sans-serif;
+  font-weight: 900;
+  content: '\f0a7  TASK';
+  background: #80c8d1;
+  color: #fff;
+  left: 0px;
+  bottom: 100%;
+  border-radius: 5px 5px 0 0;
+  padding: 5px 7px 3px;
+  font-size: 0.7em;
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
+
+.box28 {
+    position: relative;
+    margin: 2em 0;
+    padding: 25px 10px 7px;
+    border: solid 2px #FFC107;
+}
+.box28 .box-title {
+    font-family: Quicksand, sans-serif;
+    vertical-align: middle;
+    position: absolute;
+    display: inline-block;
+    top: -2px;
+    left: -2px;
+    padding: 0 9px;
+    height: 25px;
+    line-height: 25px;
+    font-size: 17px;
+    background: #FFC107;
+    color: #ffffff;
+    font-weight: bold;
+}
+.box28 p {
+    margin: 0; 
+    padding: 0;
+}
+
+
+.box27 {
+    position: relative;
+    margin: 2em 0;
+    padding: 0.5em 1em;
+    border: solid 3px #62c1ce;
+}
+.box27 .box-title {
+    font-family: Quicksand, sans-serif;
+    vertical-align: middle;
+    position: absolute;
+    display: inline-block;
+    top: -27px;
+    left: -3px;
+    padding: 0 9px;
+    height: 25px;
+    line-height: 25px;
+    font-size: 17px;
+    background: #62c1ce;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 5px 5px 0 0;
+}
+.box27 p {
+    margin: 0; 
+    padding: 0;
+}
+
+.btn-flat-border-red {
+  display: inline-block;
+  padding: 0.3em 1em;
+  text-decoration: none;
+  color: #FF6767;
+  border: solid 2px #FF6767;
+  border-radius: 3px;
+  transition: .4s;
+}
+
+.btn-flat-border-red:hover,
+.btn-flat-border-red:focus-visible {
+  background: #FF6767;
+  color: white;
+}
+
+
+.btn-flat-border {
+  display: inline-block;
+  padding: 0.3em 1em;
+  text-decoration: none;
+  font: inherit;
+  color: #67c5ff;
+  background: transparent;
+  border: solid 2px #67c5ff;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.btn-flat-border:hover,
+.btn-flat-border:focus-visible {
+  background: #67c5ff;
+  color: white;
+}
+
+.btn-flat-double-border {
+  display: inline-block;
+  padding: 0.5em 1em;
+  text-decoration: none;
+  color: #67c5ff;
+  border: double 4px #67c5ff;
+  border-radius: 3px;
+  transition: .4s;
+}
+.btn-flat-double-border:hover,
+.btn-flat-double-border:focus-visible {
+  background: #fffbef;
+}
